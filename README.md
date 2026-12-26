@@ -1,14 +1,14 @@
-# LIRIK Games
+# MALUL
 
 One launcher for the games. Install, play, and get updates that only download what changed.
 
-![LIRIK Games](launcher.png)
+![The MALUL launcher](launcher.png)
 
 ## [Download for Windows](https://github.com/datguylirik-sys/lirik-games/releases/latest/download/LirikGames-Windows.zip)
 
 1. Unpack the whole ZIP into a new folder.
 2. Start `LirikGames.exe`. There is nothing to install.
-3. Pick a game and press **Install**.
+3. Pick a game, press **Install** and choose where it goes.
 
 **Already have a game as a ZIP?** Leave it unpacked in Downloads, on the Desktop or in Documents. The launcher uses those files and only downloads what is missing.
 
@@ -17,9 +17,11 @@ One launcher for the games. Install, play, and get updates that only download wh
 ## Games
 
 - **RatCat**: rats rob a giant kitchen, cats are the police. [Game page](https://github.com/datguylirik-sys/rat-cat-game)
+- **Pop King**: pop corn, fill the giant bowl, feed the whole fair. [Game page](https://github.com/datguylirik-sys/pop-king-game)
+- **WokMan**: a busy night stall, a hot wok and hungry cats. [Game page](https://github.com/datguylirik-sys/wokman-game)
 - **Tower of Malul**: two gods, two hammers, one stone tower. [Game page](https://github.com/datguylirik-sys/monolith-game)
 
-These are test builds. Games are kept in `Saved Games\LIRIK Games\Library` in your user folder; to remove one, delete its folder there.
+These are test builds. Games go to `Saved Games\LIRIK Games\Library` in your user folder, or where you choose. To remove one, press **Open folder** and delete the folder with its name.
 
 The launcher asks GitHub for new versions. It sends nothing about you or your PC.
 
