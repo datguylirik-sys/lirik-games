@@ -26,6 +26,6 @@ One launcher for the games. Install, play, and get updates that only download wh
 
 These are test builds. Games go to `Saved Games\LIRIK Games\Library` in your user folder, or where you choose. To remove one, press **Open folder** and delete the folder with its name.
 
-The launcher asks GitHub for new versions. It sends nothing about you or your PC.
+The launcher asks GitHub for new versions, and the browser games' servers how many people are online. It sends nothing about you or your PC. Its own updates stay in the folder you unpacked it in, under `BUILDS`.
 
 Fonts: Urbanist and Barlow, SIL Open Font License.
