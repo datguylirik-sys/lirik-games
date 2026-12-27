@@ -19,6 +19,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **RatCat**: rats rob a giant kitchen, cats are the police. [Game page](https://github.com/datguylirik-sys/rat-cat-game)
 - **Pop King**: pop corn, fill the giant bowl, feed the whole fair. [Game page](https://github.com/datguylirik-sys/pop-king-game)
 - **WokMan**: a busy night stall, a hot wok and hungry cats. [Game page](https://github.com/datguylirik-sys/wokman-game)
+- **Little Big Lawnmower**: one guy, one lawnmower, one small round planet of grass. [Game page](https://github.com/datguylirik-sys/little-big-lawnmower-game)
 - **Tower of Malul**: two gods, two hammers, one stone tower. [Game page](https://github.com/datguylirik-sys/monolith-game)
 
 These are test builds. Games go to `Saved Games\LIRIK Games\Library` in your user folder, or where you choose. To remove one, press **Open folder** and delete the folder with its name.
