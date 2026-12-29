@@ -24,6 +24,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **EmoteRacer**: runners made of emotes, four keys, one smug trophy. Plays in your browser: [playlirik.com/EmoteRacer](https://playlirik.com/EmoteRacer)
 - **DrawRacer**: a hundred desks, one minute, draw what you see or get cut. Plays in your browser: [playlirik.com/DrawRacer](https://playlirik.com/DrawRacer). Log in with Twitch to join the live show.
 - **Encore**: a hundred players, one orchestra. Keep the beat or get launched into the audience. Plays in your browser: [playlirik.com/Encore](https://playlirik.com/Encore)
+- **FOG**: walk alone into the fog with a wooden sword. Somebody else did too. Plays in your browser: [playlirik.com/FOG](https://playlirik.com/FOG)
 
 These are test builds. Everything stays in the folder you unpack the launcher in: games in `Games`, settings in `Data`, its own updates in `BUILDS`. A game goes elsewhere only if you choose so. To remove one, press **Open folder** and delete the folder with its name.
 
