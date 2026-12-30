@@ -22,6 +22,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **Little Big Lawnmower**: one guy, one lawnmower, one small round planet of grass. [Game page](https://github.com/datguylirik-sys/little-big-lawnmower-game)
 - **Titan**: you are as big as a world. Break small planets apart and take their cores. [Game page](https://github.com/datguylirik-sys/titan-game)
 - **Tower of Malul**: two gods, two hammers, one stone tower. [Game page](https://github.com/datguylirik-sys/monolith-game)
+- **GasRat**: a hundred rats, one typing test. Fall behind and you leave through the ceiling. Plays in your browser: [playlirik.com/GasRat](https://playlirik.com/GasRat). Log in with Twitch to join.
 - **EmoteRacer**: runners made of emotes, four keys, one smug trophy. Plays in your browser: [playlirik.com/EmoteRacer](https://playlirik.com/EmoteRacer)
 - **DrawRacer**: a hundred desks, one minute, draw what you see or get cut. Plays in your browser: [playlirik.com/DrawRacer](https://playlirik.com/DrawRacer). Log in with Twitch to join the live show.
 - **Encore**: a hundred players, one orchestra. Keep the beat or get launched into the audience. Plays in your browser: [playlirik.com/Encore](https://playlirik.com/Encore)
