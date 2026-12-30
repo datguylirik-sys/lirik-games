@@ -26,7 +26,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **Encore**: a hundred players, one orchestra. Keep the beat or get launched into the audience. Plays in your browser: [playlirik.com/Encore](https://playlirik.com/Encore)
 - **FOG**: walk alone into the fog with a wooden sword. Somebody else did too. Plays in your browser: [playlirik.com/FOG](https://playlirik.com/FOG)
 
-These are test builds. Everything stays in the folder you unpack the launcher in: games in `Games`, settings in `Data`, its own updates in `BUILDS`. A game goes elsewhere only if you choose so. To remove one, press **Open folder** and delete the folder with its name.
+These are test builds. Everything stays in the folder you unpack the launcher in: games in `Games`, settings in `Data`, its own updates in `BUILDS`. A game goes elsewhere only if you choose so. To move or remove one, press the arrow on the game.
 
 The launcher asks GitHub for new versions, and the browser games' servers how many people are online. It sends nothing about you or your PC.
 
