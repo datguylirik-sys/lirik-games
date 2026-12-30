@@ -20,6 +20,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **Pop King**: pop corn, fill the giant bowl, feed the whole fair. [Game page](https://github.com/datguylirik-sys/pop-king-game)
 - **WokMan**: a busy night stall, a hot wok and hungry cats. [Game page](https://github.com/datguylirik-sys/wokman-game)
 - **Little Big Lawnmower**: one guy, one lawnmower, one small round planet of grass. [Game page](https://github.com/datguylirik-sys/little-big-lawnmower-game)
+- **Contender**: two gladiators, real weight, and a colosseum that falls apart around them. Alone or online. [Game page](https://github.com/datguylirik-sys/contender-game)
 - **Titan**: you are as big as a world. Break small planets apart and take their cores. [Game page](https://github.com/datguylirik-sys/titan-game)
 - **Tower of Malul**: two gods, two hammers, one stone tower. [Game page](https://github.com/datguylirik-sys/monolith-game)
 - **GasRat**: a hundred rats, one typing test. Fall behind and you leave through the ceiling. Plays in your browser: [playlirik.com/GasRat](https://playlirik.com/GasRat). Log in with Twitch to join.
