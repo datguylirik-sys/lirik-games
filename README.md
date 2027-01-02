@@ -20,6 +20,7 @@ One launcher for the games. Install, play, and get updates that only download wh
 - **Contender**: two gladiators, real weight, and a colosseum that falls apart around them. Alone or online. [Game page](https://github.com/datguylirik-sys/contender-game)
 - **Titan**: you are as big as a world. Break small planets apart and take their cores. [Game page](https://github.com/datguylirik-sys/titan-game)
 - **FOG**: walk alone into the fog with a wooden sword. Somebody else did too. Plays in your browser: [playlirik.com/FOG](https://playlirik.com/FOG)
+- **LineUp**: one barber, a line around the block, and hair that really falls. Plays in your browser: [playlirik.com/LineUp](https://playlirik.com/LineUp). Log in with Twitch when the shop is open.
 
 ### More games
 
